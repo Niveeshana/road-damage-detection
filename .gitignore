@@ -1,0 +1,56 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Raw RDD2022 dataset
+data/raw/
+RDD_SPLIT/
+
+# Prepared image and label files
+data/processed/images/
+data/processed/labels/
+data/pipeline_v1/images/images/
+data/pipeline_v1/images/labels/
+
+# Other image and video data
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+
+# Large archives
+*.zip
+*.7z
+*.rar
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.h5
+*.keras
+*.safetensors
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

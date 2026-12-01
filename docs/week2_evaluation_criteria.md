@@ -1,92 +1,52 @@
-# Week 2 – Part B: Evaluation Criteria
+# Week 2 Evaluation Criteria — AI-Based Road Damage Detection and Visualisation System
 
-## 1. Introduction
+**Version:** 1.0  
+**Student Name:** NIVEESHANA A/L BALACHANDRAN  
+**Matric Number:** A24AI0072  
+**Course:** SAIA 3113 — AI Engineering
 
-This document defines the evaluation criteria for the AI-Based Road Damage Detection and Visualisation System. The evaluation focuses on the road damage detection model, application functionality, prediction visualisation, and system performance.
+## 1. Evaluation Criteria Table
 
-The system will be evaluated using a held-out test dataset and functional testing. The evaluation criteria are linked to the project objectives, functional requirements, non-functional requirements, and Responsible AI requirements.
+| Objective / Requirement ID | Evaluation Criterion | Capability Bucket | Measurement Method | Metric | Proposed Threshold | User / Business Outcome |
+|---|---|---|---|---|---|---|
+| O2 / FR3 / NFR1 | Road Damage Detection Performance | Domain-specific capability | Evaluate model predictions against ground-truth annotations using the held-out test dataset. | mAP@0.5 | ≥ 70% | Users receive useful preliminary road damage detection results. |
+| O2 / FR3 / NFR2 / RAI1 | Detection Precision and Recall | Domain-specific capability | Calculate precision and recall for the four road damage categories using the held-out test dataset. | Overall precision and recall | Both ≥ 65% | Reduces the likelihood of incorrect detections and missed road damage. |
+| O3 / NFR3 | Image Inference Time | Cost and latency | Measure the time taken by the model to process a defined set of individual test images under documented hardware conditions. | Average inference time per image | ≤ 2 seconds | Users can review image detection results without excessive waiting. |
+| O3 / FR2 / FR7 / NFR4 | Video and Input Handling | Instruction-following capability | Test supported image and MP4 inputs, corrupted files, and unsupported file formats. | Successful handling rate for defined test cases | 100% | Users can upload supported files and receive appropriate error messages for invalid inputs. |
+| O3 / FR4 / FR5 / NFR5 | Result Visualisation | Generation capability | Use a checklist to inspect annotated images, labels, confidence scores, and detection statistics. | Completed essential display checklist items | 100% | Users can understand and review the model's output. |
+| O3 / RAI3 | Class-wise Performance Reporting | Domain-specific capability | Calculate and report precision, recall, and average precision separately for all four classes. | Number of classes with reported metrics | 4 out of 4 | Users and developers can identify categories where the model performs poorly. |
+| O3 / RAI5 | Human Oversight Notice | Instruction-following capability | Inspect the dashboard result view and verify that the human-review limitation notice is visible. | Presence of notice | 100% of result views | Users are reminded that predictions require human review. |
 
-All thresholds stated in this document are proposed targets. They are not actual experimental results.
+## 2. Evaluation Methodology
 
-## 2. Evaluation Criteria
+The evaluation will use a held-out test dataset that is kept separate from model training.
 
-| ID | Evaluation Criterion | Linked Objective / Requirement | Capability Bucket | Evaluation Method | Metric | Proposed Threshold | Expected User / Business Outcome |
-|---|---|---|---|---|---|---|---|
-| EC1 | Four-class road damage detection performance | O1, FR2, NFR1, RAI3 | Domain-specific capability | Evaluate model predictions against ground-truth annotations from the held-out test dataset. | mAP@0.5 and per-class recall | Overall mAP@0.5 ≥ 0.70; recall for each of the four classes ≥ 0.50. | The model can identify the four supported road damage categories and provide measurable detection performance. |
-| EC2 | Detection result visualisation and transparency | O2, FR3, RAI1 | Domain-specific capability | Conduct functional testing using at least 30 road images. Check whether the application displays bounding boxes, class labels, confidence scores, and the AI prediction disclaimer. | Visualisation pass rate and disclaimer display rate | At least 95% of test images display the required prediction information correctly; disclaimer appears on 100% of result screens. | Users can interpret model predictions while understanding that the output is AI-generated and not a professional engineering assessment. |
-| EC3 | Category-wise detection summary correctness | O2, FR4 | Domain-specific capability | Compare the category-wise counts displayed by the application with the detection results returned by the model for at least 30 images. | Exact count agreement rate | 100% agreement between displayed counts and model detection outputs. | Users can obtain a consistent summary of detected road damage categories without manually counting bounding boxes. |
-| EC4 | Model inference latency | O3, NFR2 | Cost and latency | Measure model inference time across at least 100 test images using the same documented hardware and software environment. | Average inference time per image | Average inference time ≤ 2 seconds per image. | Users receive predictions within a reasonable processing time during image-based analysis. |
-| EC5 | Image processing reliability and annotated image download | O2, FR1, FR5, NFR3 | Domain-specific capability | Test at least 50 valid image uploads and conduct separate tests to download annotated results. | Successful image processing rate and successful download rate | At least 95% successful processing of valid uploads; at least 95% successful annotated image downloads. | Users can reliably upload road images, obtain predictions, and save annotated results for further reference. |
+The model's object detection performance will be assessed using precision, recall, average precision, and mean average precision. Performance will also be reported separately for the four road damage categories.
 
-## 3. Additional Responsible AI Verification
+Processing time will be measured under documented hardware and model settings. Image inference time and total video processing time will be recorded separately.
 
-The following check evaluates the system's privacy requirement. It is included separately because the four capability buckets are primarily intended to organise AI capability evaluation, while privacy is an operational and Responsible AI control.
+Application functionality will be tested using supported image and video formats, as well as invalid and unsupported files. The dashboard will be checked to confirm that annotated results, confidence scores, and detection statistics are displayed correctly.
 
-| ID | Responsible AI Requirement | Evaluation Method | Metric | Proposed Threshold |
-|---|---|---|---|---|
-| RAI-EC1 | Uploaded images and annotated results should not be persistently stored without explicit user action. | Inspect application file handling and test whether temporary uploaded images and generated results are removed after the session. | Number of unauthorised persisted uploaded images or annotated results. | Zero unauthorised persisted images or results. |
+## 3. Interpretation of Thresholds
 
-## 4. Evaluation Methods and Procedures
+The thresholds in this table are initial targets for the proposed prototype. They are not measured results.
 
-### 4.1 Model Performance Evaluation
+If a threshold is not achieved, the result should be reported honestly. The model or application may require further improvement, and the reasons for not meeting the target should be discussed.
 
-The trained model will be evaluated using a held-out test dataset containing ground-truth bounding-box annotations.
+## 4. Evaluation Limitations
 
-The following metrics will be reported:
+- Model performance on RDD2022 may not represent performance on all Malaysian roads.
+- The inference-time result depends on the hardware and model configuration.
+- Confidence scores do not guarantee that a detection is correct.
+- A successful application test does not prove that the model is suitable for official road maintenance decisions.
+- Additional local data and human inspection would be useful for evaluating real-world generalisation.
 
-- **Precision:** Measures the proportion of predicted detections that are correct.
-- **Recall:** Measures the proportion of actual damage instances that are successfully detected.
-- **mAP@0.5:** Measures object detection performance at an Intersection over Union (IoU) threshold of 0.5.
-- **Per-class recall:** Measures detection recall separately for D00, D10, D20, and D40.
+## Part B Reflection
 
-The test dataset must remain separate from the training and validation datasets.
+The most important evaluation criterion is road damage detection performance, particularly the model's precision and recall.
 
-### 4.2 Application Functional Evaluation
+This criterion is important because the main purpose of the project is to identify road damage from images and videos. If the model produces many false detections, users may waste time reviewing incorrect results. If the model misses actual road damage, users may overlook defects that require attention.
 
-Functional testing will verify whether the application performs the required tasks:
+Therefore, precision, recall, and mean average precision provide important evidence about whether the model can perform its intended task.
 
-1. Accept valid road images.
-2. Process the uploaded images using the trained model.
-3. Display bounding boxes, class labels, and confidence scores.
-4. Display category-wise detection counts.
-5. Display the AI-generated prediction disclaimer.
-6. Allow users to download annotated images.
-
-Each function will be tested using suitable test images and recorded test outcomes.
-
-### 4.3 Performance Evaluation
-
-Inference time will be measured across at least 100 test images. The hardware and software environment must be documented to ensure that the reported results can be interpreted consistently.
-
-Inference time refers to model prediction time only. Image uploading, application rendering, and downloading time will not be included unless separately reported.
-
-### 4.4 Responsible AI Evaluation
-
-Responsible AI evaluation will focus on:
-
-- **Transparency:** Verify that users are informed that predictions are AI-generated.
-- **Privacy:** Verify that uploaded images and annotated results are not retained without explicit user action.
-- **Detection bias:** Report recall separately for all four damage categories to identify differences in detection performance.
-
-Any class that fails to meet the proposed per-class recall threshold must be highlighted and investigated.
-
-## 5. Evaluation Limitations
-
-The evaluation has several limitations:
-
-1. The model is trained using the RDD2022 dataset, so its performance on Malaysian road conditions may differ from its performance on the test dataset.
-2. Detection performance depends on image quality, lighting, road surface conditions, and the visibility of damage.
-3. Class imbalance may affect the model's ability to detect certain damage categories.
-4. Inference time depends on the hardware and software environment.
-5. The system evaluates static road images and does not provide real-time video monitoring or professional road condition assessments.
-
-## 6. Summary
-
-The evaluation framework focuses on five main areas: model detection performance, prediction visualisation, category-wise summary correctness, inference latency, and application reliability. An additional Responsible AI check addresses privacy.
-
-The evaluation results will be used to determine whether the developed system meets its proposed requirements and project objectives. Any unmet thresholds and limitations will be documented transparently.
-
-## 7. References
-
-1. Arya, D., et al. (2024). RDD2022: A multi-national image dataset for automatic road damage detection. *Geoscience Data Journal, 11*(4), 846–862. https://doi.org/10.1002/gdj3.260
-2. Ultralytics. YOLO Performance Metrics. https://docs.ultralytics.com/guides/yolo-performance-metrics/
+However, model accuracy alone is not enough. The application must also handle uploaded files correctly and present the detection results clearly. A useful system should combine detection performance, reliable input handling, and understandable visualisation.

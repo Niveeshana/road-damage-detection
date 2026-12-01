@@ -1,0 +1,3 @@
+﻿manifest,file_path,record_count,columns
+Image CSV,C:\Users\User\OneDrive\Desktop\Road_Damage_Detection\data\processed\image_manifest.csv,41,"split, source_image, source_label, source_image_sha256, source_label_sha256, original_width, original_height, original_mode, output_image, output_label, output_width, output_height, target_annotation_count, processing"
+Week 3 JSON,C:\Users\User\OneDrive\Desktop\Road_Damage_Detection\data\week3_manifest.json,82,"source_id, source_filename, source_sha256, prepared_output, prepared_sha256, processing_note, source_version, access_rights, status"

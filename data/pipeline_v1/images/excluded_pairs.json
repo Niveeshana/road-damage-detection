@@ -1,0 +1,97 @@
+[
+  {
+    "split": "train",
+    "image": "Czech_000040.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "train",
+    "image": "India_003959.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "train",
+    "image": "India_004229.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "train",
+    "image": "India_007321.jpg",
+    "reason": "Unknown source class ID 4 in India_007321.txt. Check the dataset YAML and update SOURCE_CLASS_NAMES_BY_ID."
+  },
+  {
+    "split": "train",
+    "image": "Japan_006052.jpg",
+    "reason": "Unknown source class ID 4 in Japan_006052.txt. Check the dataset YAML and update SOURCE_CLASS_NAMES_BY_ID."
+  },
+  {
+    "split": "train",
+    "image": "Norway_002197.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "train",
+    "image": "Norway_006251.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "val",
+    "image": "India_001807.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "val",
+    "image": "India_004719.jpg",
+    "reason": "Unknown source class ID 4 in India_004719.txt. Check the dataset YAML and update SOURCE_CLASS_NAMES_BY_ID."
+  },
+  {
+    "split": "val",
+    "image": "Norway_002214.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "val",
+    "image": "Norway_004222.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "val",
+    "image": "Norway_006560.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "test",
+    "image": "Czech_000600.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "test",
+    "image": "Czech_001293.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "test",
+    "image": "Czech_002853.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "test",
+    "image": "India_001389.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "test",
+    "image": "India_005674.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "test",
+    "image": "India_008955.jpg",
+    "reason": "No target-class annotations"
+  },
+  {
+    "split": "test",
+    "image": "Japan_007279.jpg",
+    "reason": "Unknown source class ID 4 in Japan_007279.txt. Check the dataset YAML and update SOURCE_CLASS_NAMES_BY_ID."
+  }
+]

@@ -1,0 +1,5 @@
+﻿filename,path,exists,rows,columns,file_size_bytes
+image_quality_inventory.csv,C:\Users\User\OneDrive\Desktop\Road_Damage_Detection\data\week4\image_quality_inventory.csv,False,,,
+image_validation_failures.csv,C:\Users\User\OneDrive\Desktop\Road_Damage_Detection\data\week4\image_validation_failures.csv,False,,,
+duplicate_review.csv,C:\Users\User\OneDrive\Desktop\Road_Damage_Detection\data\week4\duplicate_review.csv,False,,,
+image_pair_exclusions.csv,C:\Users\User\OneDrive\Desktop\Road_Damage_Detection\data\week4\image_pair_exclusions.csv,False,,,

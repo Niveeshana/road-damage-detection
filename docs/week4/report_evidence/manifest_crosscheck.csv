@@ -1,0 +1,3 @@
+comparison,csv_count,json_count,csv_only_count,json_only_count,exact_path_sets_match
+Original source images,41,82,0,41,False
+Prepared output images,41,82,0,41,False

@@ -1,0 +1,76 @@
+SAIA 3113 - TOPIC 4
+DATA QUALITY AND RESPONSIBLE DATA PRACTICES
+MASTER EVIDENCE EXTRACTION REPORT
+
+Generated: 2026-12-01T08:44:59.801376+00:00
+Project root: C:\Users\User\OneDrive\Desktop\Road_Damage_Detection
+
+1. MANIFEST INFORMATION
+                       measurement  value
+                    Image CSV rows     41
+               Week 3 JSON records     82
+          Visual/inventory records    100
+             Prepared images found    100
+           Prepared images missing      0
+      Original source images found    100
+    Original source images missing      0
+                 Label files found    100
+               Label files missing      0
+          Readable prepared images    100
+        Unreadable prepared images      0
+              Readable label files    100
+     Valid-format annotation lines    146
+             Malformed label lines      0
+          Invalid coordinate lines      0
+      Unknown class ID annotations      4
+  Prepared image hashes calculated    100
+            Exact duplicate groups      0
+Cross-split exact duplicate groups      0
+  Governance-related files located      2
+
+2. MANIFEST PATH COMPARISON
+            comparison  csv_count  json_count  csv_only_count  json_only_count  shared_path_count  exact_path_sets_match
+Original source images         41          82               0               41                 41                  False
+Prepared output images         41          82               0               41                 41                  False
+
+3. CLASS DISTRIBUTION
+ class_id               class_name  annotation_count  percentage
+        0 D00 - Longitudinal crack                56   38.356164
+        1   D10 - Transverse crack                43   29.452055
+        2    D20 - Alligator crack                15   10.273973
+        3            D40 - Pothole                28   19.178082
+        4       Unknown class ID 4                 4    2.739726
+
+4. DATASET SPLIT COUNTS - CSV
+split  csv_record_count
+  val                15
+train                13
+ test                13
+
+5. INVENTORY SPLIT COUNTS
+split  inventory_record_count
+ test                     100
+
+6. DERIVED SOURCE GROUPS
+derived_source_group  record_count
+         China_Drone           100
+
+7. EXACT DUPLICATE GROUPS
+No exact duplicate groups detected.
+
+8. CROSS-SPLIT EXACT DUPLICATES
+No cross-split exact duplicate groups detected.
+
+9. GOVERNANCE DOCUMENT INVENTORY
+                         filename                                                                                                              path extension  file_size_bytes
+                        README.md                                                    C:\Users\User\OneDrive\Desktop\Road_Damage_Detection\README.md       .md             3567
+governance_document_inventory.csv C:\Users\User\OneDrive\Desktop\Road_Damage_Detection\data\week4\report_evidence\governance_document_inventory.csv      .csv              105
+
+10. IMPORTANT INTERPRETATION NOTES
+- CSV, JSON, and visual inventory counts are separate measurements and must not be treated as interchangeable.
+- Filename-derived source groups are not verified geographic metadata.
+- Exact hashes do not detect near-duplicate images.
+- Unknown class IDs require verification against the authoritative dataset class mapping.
+- File presence does not prove dataset licensing, consent, or privacy compliance.
+- Successful code execution does not establish model performance or satisfy model accuracy requirements.
+- Missing evidence must be reported as Not Verified (N.V.), not assumed to have passed.

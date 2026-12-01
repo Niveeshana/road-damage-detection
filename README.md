@@ -1,117 +1,64 @@
 # AI-Based Road Damage Detection and Visualisation System
 
-## 1. Project Overview
+> A computer vision prototype that detects common road damage from uploaded images and videos and presents the results through a visualisation dashboard.
 
-This project aims to develop an AI-based system for detecting and visualising road damage using computer vision.
+## Problem Statement
 
-The system focuses on identifying four road damage categories from the RDD2022 dataset:
+Road damage such as cracks and potholes requires regular monitoring and inspection. Reviewing large numbers of road images manually can require considerable time and effort.
 
-- **D00:** Longitudinal crack
-- **D10:** Transverse crack
-- **D20:** Alligator crack
-- **D40:** Pothole
+This project uses a YOLO-based object detection model to identify road damage and a Streamlit dashboard to display annotated results and detection statistics. It is designed to support preliminary road-condition review and does not replace professional inspection.
 
-The project uses an image-processing and machine-learning approach to support road condition assessment.
+## Evidence of the Problem
 
-## 2. Dataset
+- The Ministry of Works Malaysia describes road maintenance activities that include pothole patching and scheduled inspections.  
+  Source: https://www.kkr.gov.my/en/information-on-road-maintenance
+- The MyJalan KKR application allows the public to report road defects using photographs and location information.  
+  Source: https://www.malaysia.gov.my/en/categories/safety-and-community/road-safety/myjalan-kkr-application
 
-**Dataset:** Road Damage Detection 2022 (RDD2022)
+## Initial Related Work / Existing Approaches
 
-**Source:** [RDD2022 Dataset – Kaggle](https://www.kaggle.com/datasets/aliabdelmenam/rdd-2022?resource=download)
+- **Maeda et al. (2018):** Road Damage Detection and Classification Using Deep Neural Networks with Smartphone Images.  
+  https://doi.org/10.1111/mice.12387
+- **Arya et al. (2021):** Deep Learning-Based Road Damage Detection and Classification for Multiple Countries.  
+  https://doi.org/10.1016/j.autcon.2021.103935
+- **Arya et al. (2024):** RDD2022 — A Multi-National Image Dataset for Automatic Road Damage Detection.  
+  https://doi.org/10.1002/gdj3.260
 
-The dataset contains road images with annotations for different types of road damage.
+## Engineering Gap / Limitation
 
-Only a selected sample is used for the initial Week 3 pipeline test. This sample is intended for pipeline development and validation, not for claiming representative model performance.
+The project focuses on combining road damage object detection with an accessible dashboard for image and video review. It also considers input validation, model evaluation, class imbalance, and the limitations of applying a model trained on a multi-national dataset to local road conditions.
 
-## 3. Project Scope
+## Project Objectives
 
-The project is developed in stages:
+- O1: Prepare and document the RDD2022 dataset for model development and evaluation.
+- O2: Develop a YOLO-based model to detect four road damage categories.
+- O3: Evaluate the model using precision, recall, average precision, mean average precision, and inference time.
+- O4: Develop a Streamlit dashboard for image and video upload, annotated results, and detection statistics.
+- O5: Evaluate the prototype's functionality and limitations.
 
-- **Topic 2:** Requirements analysis and system architecture planning.
-- **Topic 3:** Dataset inspection, preparation, pipeline development, and validation.
-- **Later stages:** Model development, evaluation, and visualisation.
+## Target Users
 
-## 4. Week 3 Data Pipeline
+- Road maintenance teams
+- Local authorities and infrastructure managers
+- Civil engineers and road inspectors
+- Researchers and students
 
-The Week 3 pipeline follows these main stages:
+## Data Sources
 
-1. **Ingest:** Load the selected road images from the dataset.
-2. **Inspect:** Examine image properties, formats, dimensions, and data quality.
-3. **Prepare:** Convert images into the selected standard format.
-4. **Validate:** Check that the prepared images exist and are readable.
-5. **Store:** Save the processed images in the pipeline output directory.
-6. **Record lineage:** Generate a manifest containing source information, processing configuration, output details, and SHA-256 checksums.
+- RDD2022 Road Damage Dataset: https://figshare.com/articles/dataset/RDD2022_-_The_multi-national_Road_Damage_Dataset_released_through_CRDDC_2022/21431547
+- RDD2022 Research Article: https://doi.org/10.1002/gdj3.260
+- Ministry of Works Malaysia — Information on Road Maintenance: https://www.kkr.gov.my/en/information-on-road-maintenance
+- MyJalan KKR Application: https://www.malaysia.gov.my/en/categories/safety-and-community/road-safety/myjalan-kkr-application
 
-## 5. Project Structure
+## Responsible AI Considerations
 
-```text
-road-damage-detection/
-│
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   ├── pipeline_v1/
-│   └── week3_manifest.json
-│
-├── docs/
-│   ├── week3_data_inventory.md
-│   ├── week3_pipeline_decisions.md
-│   └── week3_pipeline_diagram.png
-│
-├── notebooks/
-│   └── week3_pipeline.ipynb
-│
-├── evaluation/
-│
-├── research/
-│
-├── README.md
-└── requirements.txt
-```
+- False positive and false negative detections.
+- Dataset bias and limited generalisation to local road conditions.
+- Privacy risks from faces and vehicle registration numbers in images or videos.
+- The need for human review before maintenance decisions are made.
 
-*Note: The actual folders and files may vary as the project develops.*
+## Weekly Progress
 
-## 6. Pipeline Outputs
-
-The Week 3 pipeline produces:
-
-- Prepared road images.
-- A pipeline execution manifest.
-- Source-to-output mapping information.
-- Validation results.
-- SHA-256 checksums for traceability and repeatability checks.
-
-## 7. Tools and Technologies
-
-- Python
-- Google Colab
-- OpenCV
-- Pillow (PIL)
-- NumPy
-- Git and GitHub
-- Draw.io
-
-## 8. Current Development Status
-
-**Completed / In Progress:**
-
-- Project requirements and architecture planning.
-- RDD2022 dataset selection.
-- Dataset inspection and inventory.
-- Image preparation pipeline development.
-- Pipeline validation and lineage recording.
-- Pipeline architecture documentation.
-
-**Future Development:**
-
-- Road damage detection model development.
-- Model training and performance evaluation.
-- Road damage visualisation.
-- Integration into a web-based application.
-
-## 9. Important Notes
-
-- The Week 3 sample is used for pipeline testing and does not represent the entire RDD2022 dataset.
-- Dataset annotations must be preserved and correctly mapped to their corresponding images for later object-detection training.
-- Dataset licensing and redistribution conditions must be checked before sharing the dataset or its contents.
-- The current pipeline is a data preparation workflow; it is not yet a trained road damage detection model.
+| Week | Focus | Deliverable | Status |
+|---|---|---|---|
+| W1 | System map + project scope | README + docs | ✅ |

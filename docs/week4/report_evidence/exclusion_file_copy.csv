@@ -1,0 +1,20 @@
+split,image,label,reason
+train,Czech_000040.jpg,Czech_000040.txt,No target-class annotations after filtering
+train,India_003959.jpg,India_003959.txt,No target-class annotations after filtering
+train,India_004229.jpg,India_004229.txt,No target-class annotations after filtering
+train,India_007321.jpg,India_007321.txt,Unknown source class ID 4 in India_007321.txt. Check the dataset YAML and update SOURCE_CLASS_NAMES_BY_ID.
+train,Japan_006052.jpg,Japan_006052.txt,Unknown source class ID 4 in Japan_006052.txt. Check the dataset YAML and update SOURCE_CLASS_NAMES_BY_ID.
+train,Norway_002197.jpg,Norway_002197.txt,No target-class annotations after filtering
+train,Norway_006251.jpg,Norway_006251.txt,No target-class annotations after filtering
+val,India_001807.jpg,India_001807.txt,No target-class annotations after filtering
+val,India_004719.jpg,India_004719.txt,Unknown source class ID 4 in India_004719.txt. Check the dataset YAML and update SOURCE_CLASS_NAMES_BY_ID.
+val,Norway_002214.jpg,Norway_002214.txt,No target-class annotations after filtering
+val,Norway_004222.jpg,Norway_004222.txt,No target-class annotations after filtering
+val,Norway_006560.jpg,Norway_006560.txt,No target-class annotations after filtering
+test,Czech_000600.jpg,Czech_000600.txt,No target-class annotations after filtering
+test,Czech_001293.jpg,Czech_001293.txt,No target-class annotations after filtering
+test,Czech_002853.jpg,Czech_002853.txt,No target-class annotations after filtering
+test,India_001389.jpg,India_001389.txt,No target-class annotations after filtering
+test,India_005674.jpg,India_005674.txt,No target-class annotations after filtering
+test,India_008955.jpg,India_008955.txt,No target-class annotations after filtering
+test,Japan_007279.jpg,Japan_007279.txt,Unknown source class ID 4 in Japan_007279.txt. Check the dataset YAML and update SOURCE_CLASS_NAMES_BY_ID.

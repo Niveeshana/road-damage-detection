@@ -1,0 +1,147 @@
+﻿filename,split,label_path,line_number,class_id,class_name,x_center,y_center,width,height,valid_coordinates
+China_Drone_000008.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000008.txt,1,1,D10 - Transverse crack,0.405273,0.783203,0.591797,0.195312,True
+China_Drone_000017.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000017.txt,1,1,D10 - Transverse crack,0.246094,0.716797,0.300781,0.046875,True
+China_Drone_000040.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000040.txt,1,0,D00 - Longitudinal crack,0.182617,0.37207,0.044922,0.185547,True
+China_Drone_000040.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000040.txt,2,1,D10 - Transverse crack,0.185547,0.856445,0.246094,0.041016,True
+China_Drone_000052.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000052.txt,1,1,D10 - Transverse crack,0.956055,0.62207,0.087891,0.201172,True
+China_Drone_000053.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000053.txt,1,2,D20 - Alligator crack,0.81543,0.125977,0.205078,0.248047,True
+China_Drone_000075.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000075.txt,1,1,D10 - Transverse crack,0.318359,0.49707,0.113281,0.044922,True
+China_Drone_000085.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000085.txt,1,1,D10 - Transverse crack,0.500977,0.144531,0.998047,0.171875,True
+China_Drone_000092.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000092.txt,1,0,D00 - Longitudinal crack,0.413086,0.279297,0.099609,0.378906,True
+China_Drone_000092.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000092.txt,2,0,D00 - Longitudinal crack,0.479492,0.634766,0.060547,0.320312,True
+China_Drone_000092.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000092.txt,3,0,D00 - Longitudinal crack,0.401367,0.899414,0.056641,0.201172,True
+China_Drone_000096.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000096.txt,1,1,D10 - Transverse crack,0.825195,0.048828,0.087891,0.035156,True
+China_Drone_000098.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000098.txt,1,0,D00 - Longitudinal crack,0.40625,0.24707,0.074219,0.490234,True
+China_Drone_000098.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000098.txt,2,0,D00 - Longitudinal crack,0.401367,0.90625,0.076172,0.1875,True
+China_Drone_000099.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000099.txt,1,0,D00 - Longitudinal crack,0.348633,0.564453,0.373047,0.496094,True
+China_Drone_000099.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000099.txt,2,3,D40 - Pothole,0.407227,0.935547,0.275391,0.128906,True
+China_Drone_000101.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000101.txt,1,3,D40 - Pothole,0.626953,0.543945,0.386719,0.150391,True
+China_Drone_000109.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000109.txt,1,0,D00 - Longitudinal crack,0.461914,0.514648,0.119141,0.830078,True
+China_Drone_000109.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000109.txt,2,0,D00 - Longitudinal crack,0.351562,0.21582,0.097656,0.068359,True
+China_Drone_000116.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000116.txt,1,3,D40 - Pothole,0.220703,0.166016,0.351562,0.328125,True
+China_Drone_000116.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000116.txt,2,2,D20 - Alligator crack,0.232422,0.820312,0.1875,0.148438,True
+China_Drone_000119.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000119.txt,1,0,D00 - Longitudinal crack,0.291016,0.657227,0.042969,0.263672,True
+China_Drone_000121.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000121.txt,1,3,D40 - Pothole,0.216797,0.27832,0.429688,0.248047,True
+China_Drone_000127.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000127.txt,1,1,D10 - Transverse crack,0.728516,0.507812,0.542969,0.367188,True
+China_Drone_000128.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000128.txt,1,0,D00 - Longitudinal crack,0.509766,0.803711,0.074219,0.318359,True
+China_Drone_000150.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000150.txt,1,1,D10 - Transverse crack,0.636719,0.25,0.726562,0.496094,True
+China_Drone_000176.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000176.txt,1,0,D00 - Longitudinal crack,0.297852,0.824219,0.033203,0.351562,True
+China_Drone_000176.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000176.txt,2,1,D10 - Transverse crack,0.724609,0.962891,0.550781,0.070312,True
+China_Drone_000177.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000177.txt,1,3,D40 - Pothole,0.106445,0.367188,0.208984,0.730469,True
+China_Drone_000182.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000182.txt,1,0,D00 - Longitudinal crack,0.125977,0.328125,0.076172,0.425781,True
+China_Drone_000186.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000186.txt,1,1,D10 - Transverse crack,0.317383,0.136719,0.611328,0.175781,True
+China_Drone_000214.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000214.txt,1,3,D40 - Pothole,0.146484,0.375977,0.085938,0.748047,True
+China_Drone_000214.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000214.txt,2,3,D40 - Pothole,0.417969,0.537109,0.066406,0.464844,True
+China_Drone_000214.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000214.txt,3,3,D40 - Pothole,0.195312,0.874023,0.386719,0.251953,True
+China_Drone_000216.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000216.txt,1,0,D00 - Longitudinal crack,0.232422,0.510742,0.082031,0.978516,True
+China_Drone_000217.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000217.txt,1,0,D00 - Longitudinal crack,0.116211,0.893555,0.052734,0.185547,True
+China_Drone_000222.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000222.txt,1,0,D00 - Longitudinal crack,0.296875,0.378906,0.234375,0.753906,True
+China_Drone_000241.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000241.txt,1,3,D40 - Pothole,0.608398,0.084961,0.701172,0.166016,True
+China_Drone_000243.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000243.txt,1,3,D40 - Pothole,0.884766,0.053711,0.230469,0.103516,True
+China_Drone_000262.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000262.txt,1,1,D10 - Transverse crack,0.535156,0.537109,0.316406,0.113281,True
+China_Drone_000263.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000263.txt,1,3,D40 - Pothole,0.888672,0.560547,0.222656,0.09375,True
+China_Drone_000264.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000264.txt,1,1,D10 - Transverse crack,0.53418,0.226562,0.349609,0.046875,True
+China_Drone_000264.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000264.txt,2,0,D00 - Longitudinal crack,0.508789,0.105469,0.044922,0.207031,True
+China_Drone_000266.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000266.txt,1,2,D20 - Alligator crack,0.637695,0.430664,0.287109,0.251953,True
+China_Drone_000266.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000266.txt,2,3,D40 - Pothole,0.598633,0.869141,0.521484,0.261719,True
+China_Drone_000268.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000268.txt,1,1,D10 - Transverse crack,0.547852,0.145508,0.111328,0.083984,True
+China_Drone_000272.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000272.txt,1,2,D20 - Alligator crack,0.856445,0.59082,0.267578,0.326172,True
+China_Drone_000273.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000273.txt,1,3,D40 - Pothole,0.681641,0.066406,0.636719,0.128906,True
+China_Drone_000277.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000277.txt,1,0,D00 - Longitudinal crack,0.114258,0.545898,0.056641,0.888672,True
+China_Drone_000277.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000277.txt,2,1,D10 - Transverse crack,0.125977,0.772461,0.240234,0.072266,True
+China_Drone_000278.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000278.txt,1,3,D40 - Pothole,0.266602,0.500977,0.529297,0.998047,True
+China_Drone_000286.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000286.txt,1,4,Unknown class ID 4,0.217773,0.719727,0.138672,0.361328,True
+China_Drone_000286.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000286.txt,2,0,D00 - Longitudinal crack,0.192383,0.955078,0.044922,0.089844,True
+China_Drone_000288.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000288.txt,1,3,D40 - Pothole,0.404297,0.828125,0.464844,0.34375,True
+China_Drone_000290.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000290.txt,1,2,D20 - Alligator crack,0.850586,0.706055,0.146484,0.173828,True
+China_Drone_000290.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000290.txt,2,0,D00 - Longitudinal crack,0.838867,0.896484,0.048828,0.207031,True
+China_Drone_000297.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000297.txt,1,1,D10 - Transverse crack,0.674805,0.746094,0.326172,0.09375,True
+China_Drone_000297.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000297.txt,2,0,D00 - Longitudinal crack,0.692383,0.881836,0.041016,0.236328,True
+China_Drone_000311.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000311.txt,1,2,D20 - Alligator crack,0.689453,0.81543,0.226562,0.236328,True
+China_Drone_000314.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000314.txt,1,2,D20 - Alligator crack,0.535156,0.492188,0.664062,0.664062,True
+China_Drone_000314.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000314.txt,2,0,D00 - Longitudinal crack,0.09375,0.400391,0.183594,0.097656,True
+China_Drone_000314.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000314.txt,3,0,D00 - Longitudinal crack,0.587891,0.914062,0.09375,0.171875,True
+China_Drone_000314.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000314.txt,4,0,D00 - Longitudinal crack,0.863281,0.078125,0.046875,0.152344,True
+China_Drone_000323.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000323.txt,1,1,D10 - Transverse crack,0.62207,0.043945,0.158203,0.083984,True
+China_Drone_000330.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000330.txt,1,0,D00 - Longitudinal crack,0.628906,0.500977,0.101562,0.998047,True
+China_Drone_000334.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000334.txt,1,0,D00 - Longitudinal crack,0.305664,0.575195,0.041016,0.111328,True
+China_Drone_000334.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000334.txt,2,1,D10 - Transverse crack,0.407227,0.943359,0.376953,0.0625,True
+China_Drone_000341.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000341.txt,1,3,D40 - Pothole,0.901367,0.109375,0.197266,0.050781,True
+China_Drone_000343.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000343.txt,1,0,D00 - Longitudinal crack,0.4375,0.40625,0.253906,0.808594,True
+China_Drone_000343.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000343.txt,2,3,D40 - Pothole,0.154297,0.860352,0.304688,0.279297,True
+China_Drone_000344.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000344.txt,1,0,D00 - Longitudinal crack,0.493164,0.276367,0.037109,0.185547,True
+China_Drone_000346.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000346.txt,1,0,D00 - Longitudinal crack,0.097656,0.796875,0.191406,0.40625,True
+China_Drone_000348.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000348.txt,1,0,D00 - Longitudinal crack,0.076172,0.500977,0.109375,0.998047,True
+China_Drone_000351.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000351.txt,1,0,D00 - Longitudinal crack,0.662109,0.382812,0.035156,0.273438,True
+China_Drone_000359.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000359.txt,1,0,D00 - Longitudinal crack,0.236328,0.848633,0.046875,0.298828,True
+China_Drone_000361.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000361.txt,1,0,D00 - Longitudinal crack,0.615234,0.500977,0.070312,0.998047,True
+China_Drone_000380.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000380.txt,1,1,D10 - Transverse crack,0.256836,0.616211,0.361328,0.119141,True
+China_Drone_000383.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000383.txt,1,4,Unknown class ID 4,0.633789,0.129883,0.240234,0.224609,True
+China_Drone_000401.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000401.txt,1,1,D10 - Transverse crack,0.304688,0.064453,0.59375,0.085938,True
+China_Drone_000408.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000408.txt,1,1,D10 - Transverse crack,0.170898,0.418945,0.337891,0.064453,True
+China_Drone_000408.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000408.txt,2,0,D00 - Longitudinal crack,0.307617,0.349609,0.083984,0.570312,True
+China_Drone_000416.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000416.txt,1,1,D10 - Transverse crack,0.30957,0.727539,0.076172,0.033203,True
+China_Drone_000416.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000416.txt,2,1,D10 - Transverse crack,0.727539,0.751953,0.533203,0.058594,True
+China_Drone_000423.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000423.txt,1,3,D40 - Pothole,0.364258,0.771484,0.666016,0.457031,True
+China_Drone_000431.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000431.txt,1,1,D10 - Transverse crack,0.324219,0.380859,0.644531,0.097656,True
+China_Drone_000438.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000438.txt,1,1,D10 - Transverse crack,0.500977,0.543945,0.998047,0.076172,True
+China_Drone_000451.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000451.txt,1,4,Unknown class ID 4,0.088867,0.321289,0.072266,0.060547,True
+China_Drone_000457.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000457.txt,1,0,D00 - Longitudinal crack,0.077148,0.31543,0.150391,0.251953,True
+China_Drone_000459.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000459.txt,1,1,D10 - Transverse crack,0.130859,0.839844,0.222656,0.0625,True
+China_Drone_000459.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000459.txt,2,0,D00 - Longitudinal crack,0.473633,0.93457,0.462891,0.130859,True
+China_Drone_000460.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000460.txt,1,0,D00 - Longitudinal crack,0.296875,0.500977,0.089844,0.998047,True
+China_Drone_000465.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000465.txt,1,3,D40 - Pothole,0.416992,0.544922,0.435547,0.152344,True
+China_Drone_000465.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000465.txt,2,3,D40 - Pothole,0.827148,0.564453,0.345703,0.148438,True
+China_Drone_000470.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000470.txt,1,3,D40 - Pothole,0.87207,0.725586,0.146484,0.267578,True
+China_Drone_000474.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000474.txt,1,0,D00 - Longitudinal crack,0.386719,0.21875,0.054688,0.433594,True
+China_Drone_000474.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000474.txt,2,0,D00 - Longitudinal crack,0.655273,0.292969,0.048828,0.335938,True
+China_Drone_000474.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000474.txt,3,1,D10 - Transverse crack,0.170898,0.780273,0.263672,0.048828,True
+China_Drone_000474.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000474.txt,4,2,D20 - Alligator crack,0.383789,0.791016,0.177734,0.101562,True
+China_Drone_000474.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000474.txt,5,2,D20 - Alligator crack,0.713867,0.766602,0.322266,0.130859,True
+China_Drone_000475.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000475.txt,1,1,D10 - Transverse crack,0.323242,0.660156,0.201172,0.0625,True
+China_Drone_000479.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000479.txt,1,0,D00 - Longitudinal crack,0.550781,0.611328,0.238281,0.777344,True
+China_Drone_000480.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000480.txt,1,1,D10 - Transverse crack,0.620117,0.782227,0.759766,0.091797,True
+China_Drone_000480.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000480.txt,2,0,D00 - Longitudinal crack,0.514648,0.310547,0.056641,0.433594,True
+China_Drone_000480.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000480.txt,3,1,D10 - Transverse crack,0.59668,0.021484,0.451172,0.039062,True
+China_Drone_000487.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000487.txt,1,4,Unknown class ID 4,0.12207,0.639648,0.240234,0.166016,True
+China_Drone_000487.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000487.txt,2,2,D20 - Alligator crack,0.105469,0.481445,0.207031,0.107422,True
+China_Drone_000491.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000491.txt,1,1,D10 - Transverse crack,0.048828,0.492188,0.09375,0.03125,True
+China_Drone_000499.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000499.txt,1,0,D00 - Longitudinal crack,0.600586,0.714844,0.044922,0.277344,True
+China_Drone_000505.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000505.txt,1,0,D00 - Longitudinal crack,0.736328,0.134766,0.039062,0.265625,True
+China_Drone_000509.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000509.txt,1,0,D00 - Longitudinal crack,0.927734,0.209961,0.089844,0.416016,True
+China_Drone_000509.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000509.txt,2,1,D10 - Transverse crack,0.478516,0.827148,0.257812,0.056641,True
+China_Drone_000509.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000509.txt,3,0,D00 - Longitudinal crack,0.827148,0.681641,0.255859,0.492188,True
+China_Drone_000513.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000513.txt,1,1,D10 - Transverse crack,0.500977,0.859375,0.998047,0.175781,True
+China_Drone_000513.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000513.txt,2,0,D00 - Longitudinal crack,0.202148,0.292969,0.083984,0.503906,True
+China_Drone_000516.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000516.txt,1,0,D00 - Longitudinal crack,0.495117,0.286133,0.087891,0.568359,True
+China_Drone_000517.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000517.txt,1,1,D10 - Transverse crack,0.515625,0.294922,0.347656,0.050781,True
+China_Drone_000517.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000517.txt,2,0,D00 - Longitudinal crack,0.061523,0.814453,0.080078,0.367188,True
+China_Drone_000538.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000538.txt,1,3,D40 - Pothole,0.432617,0.813477,0.302734,0.373047,True
+China_Drone_000549.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000549.txt,1,3,D40 - Pothole,0.636719,0.350586,0.660156,0.232422,True
+China_Drone_000549.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000549.txt,2,3,D40 - Pothole,0.374023,0.97168,0.462891,0.056641,True
+China_Drone_000550.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000550.txt,1,1,D10 - Transverse crack,0.842773,0.545898,0.310547,0.056641,True
+China_Drone_000566.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000566.txt,1,2,D20 - Alligator crack,0.650391,0.532227,0.699219,0.853516,True
+China_Drone_000572.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000572.txt,1,3,D40 - Pothole,0.797852,0.527344,0.404297,0.320312,True
+China_Drone_000593.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000593.txt,1,3,D40 - Pothole,0.474609,0.697266,0.113281,0.597656,True
+China_Drone_000596.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000596.txt,1,0,D00 - Longitudinal crack,0.810547,0.734375,0.058594,0.53125,True
+China_Drone_000607.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000607.txt,1,1,D10 - Transverse crack,0.678711,0.897461,0.642578,0.068359,True
+China_Drone_000607.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000607.txt,2,2,D20 - Alligator crack,0.316406,0.931641,0.070312,0.058594,True
+China_Drone_000608.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000608.txt,1,3,D40 - Pothole,0.164062,0.424805,0.324219,0.494141,True
+China_Drone_000609.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000609.txt,1,1,D10 - Transverse crack,0.229492,0.663086,0.333984,0.056641,True
+China_Drone_000609.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000609.txt,2,0,D00 - Longitudinal crack,0.146484,0.311523,0.058594,0.126953,True
+China_Drone_000616.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000616.txt,1,2,D20 - Alligator crack,0.304688,0.488281,0.605469,0.804688,True
+China_Drone_000616.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000616.txt,2,1,D10 - Transverse crack,0.685547,0.818359,0.210938,0.066406,True
+China_Drone_000616.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000616.txt,3,1,D10 - Transverse crack,0.911133,0.975586,0.177734,0.048828,True
+China_Drone_000621.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000621.txt,1,1,D10 - Transverse crack,0.280273,0.234375,0.556641,0.089844,True
+China_Drone_000621.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000621.txt,2,2,D20 - Alligator crack,0.625977,0.234375,0.095703,0.070312,True
+China_Drone_000622.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000622.txt,1,1,D10 - Transverse crack,0.416992,0.146484,0.646484,0.054688,True
+China_Drone_000623.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000623.txt,1,1,D10 - Transverse crack,0.308594,0.046875,0.613281,0.089844,True
+China_Drone_000623.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000623.txt,2,0,D00 - Longitudinal crack,0.453125,0.49707,0.070312,0.373047,True
+China_Drone_000625.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000625.txt,1,0,D00 - Longitudinal crack,0.637695,0.798828,0.298828,0.375,True
+China_Drone_000626.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000626.txt,1,1,D10 - Transverse crack,0.459961,0.425781,0.271484,0.070312,True
+China_Drone_000626.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000626.txt,2,2,D20 - Alligator crack,0.795898,0.43457,0.384766,0.134766,True
+China_Drone_000626.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000626.txt,3,0,D00 - Longitudinal crack,0.798828,0.740234,0.054688,0.261719,True
+China_Drone_000628.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000628.txt,1,0,D00 - Longitudinal crack,0.532227,0.389648,0.099609,0.775391,True
+China_Drone_000628.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000628.txt,2,0,D00 - Longitudinal crack,0.380859,0.828125,0.078125,0.339844,True
+China_Drone_000629.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000629.txt,1,3,D40 - Pothole,0.592773,0.618164,0.361328,0.763672,True
+China_Drone_000631.png,test,C:\content\week3_project\data\raw\RDD_SPLIT\test\labels\China_Drone_000631.txt,1,0,D00 - Longitudinal crack,0.924805,0.300781,0.052734,0.597656,True

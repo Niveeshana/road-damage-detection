@@ -1,0 +1,6 @@
+﻿class_id,class_name,annotation_count,percentage
+0,D00 - Longitudinal crack,56,38.35616438356164
+1,D10 - Transverse crack,43,29.45205479452055
+2,D20 - Alligator crack,15,10.273972602739725
+3,D40 - Pothole,28,19.17808219178082
+4,Unknown class ID 4,4,2.73972602739726

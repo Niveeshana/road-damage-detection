@@ -1,0 +1,21 @@
+﻿measurement,value
+Image CSV rows,41
+Week 3 JSON records,82
+Visual/inventory records,100
+Prepared images found,100
+Prepared images missing,0
+Original source images found,100
+Original source images missing,0
+Label files found,100
+Label files missing,0
+Readable prepared images,100
+Unreadable prepared images,0
+Readable label files,100
+Valid-format annotation lines,146
+Malformed label lines,0
+Invalid coordinate lines,0
+Unknown class ID annotations,4
+Prepared image hashes calculated,100
+Exact duplicate groups,0
+Cross-split exact duplicate groups,0
+Governance-related files located,2

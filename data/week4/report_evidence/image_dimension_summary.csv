@@ -1,0 +1,5 @@
+measurement,count,minimum,maximum,mean,median
+original_width,41,512,4040,1137.68,600.0
+original_height,41,512,2044,844.32,600.0
+output_width,41,512,4040,1137.68,600.0
+output_height,41,512,2044,844.32,600.0
